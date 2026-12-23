@@ -1,0 +1,674 @@
+{
+  "round1": [
+    {
+      "n": 1,
+      "prompt": "📱 + 🔋",
+      "answer": "Mobile Battery"
+    },
+    {
+      "n": 2,
+      "prompt": "🌞 + ⚡",
+      "answer": "Solar Energy"
+    },
+    {
+      "n": 3,
+      "prompt": "💻 + 🦠",
+      "answer": "Computer Virus"
+    },
+    {
+      "n": 4,
+      "prompt": "🌧️ + ☂️",
+      "answer": "Rain Protection"
+    },
+    {
+      "n": 5,
+      "prompt": "🔒 + 🔑",
+      "answer": "Password / Security Key"
+    },
+    {
+      "n": 6,
+      "prompt": "📡 + 🌐",
+      "answer": "Internet Communication"
+    },
+    {
+      "n": 7,
+      "prompt": "🚗 + ⚡",
+      "answer": "Electric Vehicle"
+    },
+    {
+      "n": 8,
+      "prompt": "⌨️ + 🖥️",
+      "answer": "Computer Keyboard"
+    },
+    {
+      "n": 9,
+      "prompt": "🌍 + 🌡️",
+      "answer": "Global Warming"
+    },
+    {
+      "n": 10,
+      "prompt": "🤖 + 🧠",
+      "answer": "Artificial Intelligence"
+    },
+    {
+      "n": 11,
+      "prompt": "🔋 + 🚗",
+      "answer": "Electric Car Battery"
+    },
+    {
+      "n": 12,
+      "prompt": "🌙 + ☀️",
+      "answer": "Day and Night"
+    },
+    {
+      "n": 13,
+      "prompt": "📷 + 💾",
+      "answer": "Digital Camera Storage"
+    },
+    {
+      "n": 14,
+      "prompt": "🧑‍💻 + 🌐",
+      "answer": "Web Developer"
+    },
+    {
+      "n": 15,
+      "prompt": "🔊 + 🎵",
+      "answer": "Sound System"
+    },
+    {
+      "n": 16,
+      "prompt": "🧊 + 🔥",
+      "answer": "Temperature Change"
+    },
+    {
+      "n": 17,
+      "prompt": "🛰️ + 📡",
+      "answer": "Satellite Communication"
+    },
+    {
+      "n": 18,
+      "prompt": "🧠 + 💻",
+      "answer": "Machine Intelligence"
+    },
+    {
+      "n": 19,
+      "prompt": "🔌 + 🏠",
+      "answer": "Electricity Supply"
+    },
+    {
+      "n": 20,
+      "prompt": "🌐 + 🛡️",
+      "answer": "Cybersecurity"
+    },
+    {
+      "n": 21,
+      "prompt": "🕸️ + 🌍",
+      "answer": "World Wide Web"
+    },
+    {
+      "n": 22,
+      "prompt": "⚡ + 📉",
+      "answer": "Power Reduction"
+    },
+    {
+      "n": 23,
+      "prompt": "🔬 + 💡",
+      "answer": "Scientific Innovation"
+    },
+    {
+      "n": 24,
+      "prompt": "🧬 + 🤖",
+      "answer": "Bio-robotics"
+    },
+    {
+      "n": 25,
+      "prompt": "🚀 + 📡",
+      "answer": "Space Communication"
+    },
+    {
+      "n": 26,
+      "prompt": "🔄 + ☁️",
+      "answer": "Cloud Backup"
+    },
+    {
+      "n": 27,
+      "prompt": "🧠 + ⚡",
+      "answer": "Brain Power"
+    },
+    {
+      "n": 28,
+      "prompt": "🔐 + 💻",
+      "answer": "Computer Security"
+    },
+    {
+      "n": 29,
+      "prompt": "🌞 + 🔋",
+      "answer": "Solar Power Storage"
+    },
+    {
+      "n": 30,
+      "prompt": "🤖 + 🌍",
+      "answer": "Smart Technology"
+    }
+  ],
+  "round4": [
+    {
+      "n": 1,
+      "prompt": "3-1-20",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "CAT"
+    },
+    {
+      "n": 2,
+      "prompt": "0001",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "1"
+    },
+    {
+      "n": 3,
+      "prompt": "13-5-13-15-18-25",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "MEMORY"
+    },
+    {
+      "n": 4,
+      "prompt": "1010",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "10"
+    },
+    {
+      "n": 5,
+      "prompt": "4-15-7",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "DOG"
+    },
+    {
+      "n": 6,
+      "prompt": "0011",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "3"
+    },
+    {
+      "n": 7,
+      "prompt": "3-9-18-3-21-9-20",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "CIRCUIT"
+    },
+    {
+      "n": 8,
+      "prompt": "1111",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "15"
+    },
+    {
+      "n": 9,
+      "prompt": "2-15-15-11",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "BOOK"
+    },
+    {
+      "n": 10,
+      "prompt": "0100",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "4"
+    },
+    {
+      "n": 11,
+      "prompt": "2-1-20-20-5-18-25",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "BATTERY"
+    },
+    {
+      "n": 12,
+      "prompt": "101010",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "42"
+    },
+    {
+      "n": 13,
+      "prompt": "8-1-20",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "HAT"
+    },
+    {
+      "n": 14,
+      "prompt": "10000",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "16"
+    },
+    {
+      "n": 15,
+      "prompt": "16-18-15-7-18-1-13",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "PROGRAM"
+    },
+    {
+      "n": 16,
+      "prompt": "1100100",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "100"
+    },
+    {
+      "n": 17,
+      "prompt": "19-21-14",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "SUN"
+    },
+    {
+      "n": 18,
+      "prompt": "0110",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "6"
+    },
+    {
+      "n": 19,
+      "prompt": "9-14-20-5-18-14-5-20",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "INTERNET"
+    },
+    {
+      "n": 20,
+      "prompt": "111000",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "56"
+    },
+    {
+      "n": 21,
+      "prompt": "1-21-20-15-13-1-20-9-15-14",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "AUTOMATION"
+    },
+    {
+      "n": 22,
+      "prompt": "1001",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "9"
+    },
+    {
+      "n": 23,
+      "prompt": "13-15-4-21-12-1-20-9-15-14",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "MODULATION"
+    },
+    {
+      "n": 24,
+      "prompt": "1010101",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "85"
+    },
+    {
+      "n": 25,
+      "prompt": "6-18-5-17-21-5-14-3-25",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "FREQUENCY"
+    },
+    {
+      "n": 26,
+      "prompt": "11001000",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "200"
+    },
+    {
+      "n": 27,
+      "prompt": "3-15-13-13-21-14-9-3-1-20-9-15-14",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "COMMUNICATION"
+    },
+    {
+      "n": 28,
+      "prompt": "1111111",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "127"
+    },
+    {
+      "n": 29,
+      "prompt": "13-9-3-18-15-16-18-15-3-5-19-19-15-18",
+      "hint": "A = 1, B = 2, C = 3 ... Z = 26",
+      "answer": "MICROPROCESSOR"
+    },
+    {
+      "n": 30,
+      "prompt": "11111111",
+      "hint": "Convert the binary code into a decimal number.",
+      "answer": "255"
+    }
+  ],
+  "round5": [
+    {
+      "n": 1,
+      "kind": "RAPID FIRE",
+      "prompt": "What is the SI unit of capacitance?",
+      "options": [
+        "A) Ohm",
+        "B) Farad",
+        "C) Henry",
+        "D) Watt"
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 2,
+      "kind": "FACT OR FAKE",
+      "prompt": "A transformer works on electromagnetic induction.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 3,
+      "kind": "RAPID FIRE",
+      "prompt": "What is the binary equivalent of decimal 25?",
+      "options": [
+        "A) 10101",
+        "B) 11001",
+        "C) 11100",
+        "D) 10011"
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 4,
+      "kind": "FACT OR FAKE",
+      "prompt": "An XOR gate gives HIGH output when both inputs are the same.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 5,
+      "kind": "RAPID FIRE",
+      "prompt": "Which semiconductor device is used for amplification?",
+      "options": [
+        "A) Diode",
+        "B) Resistor",
+        "C) Transistor",
+        "D) Capacitor"
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 6,
+      "kind": "RAPID FIRE",
+      "prompt": "What is the full form of CMOS?",
+      "options": [
+        "A) Complementary Metal-Oxide-Semiconductor",
+        "B) Central Memory Operating System",
+        "C) Common Metal Output System",
+        "D) Control Mode Oscillator System"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 7,
+      "kind": "FACT OR FAKE",
+      "prompt": "An ideal op-amp has zero input impedance.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 8,
+      "kind": "RAPID FIRE",
+      "prompt": "Which law relates voltage, current and resistance?",
+      "options": [
+        "A) Faraday's Law",
+        "B) Ohm's Law",
+        "C) Kirchhoff's Law",
+        "D) Coulomb's Law"
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 9,
+      "kind": "FACT OR FAKE",
+      "prompt": "A Zener diode is commonly used for voltage regulation.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 10,
+      "kind": "RAPID FIRE",
+      "prompt": "What is the SI unit of inductance?",
+      "options": [
+        "A) Tesla",
+        "B) Weber",
+        "C) Henry",
+        "D) Farad"
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 11,
+      "kind": "FACT OR FAKE",
+      "prompt": "A capacitor blocks steady-state DC after charging.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 12,
+      "kind": "RAPID FIRE",
+      "prompt": "Which logic gate is called a universal gate?",
+      "options": [
+        "A) OR gate",
+        "B) NOT gate",
+        "C) NAND gate",
+        "D) XOR gate"
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 13,
+      "kind": "RAPID FIRE",
+      "prompt": "What is the full form of ADC?",
+      "options": [
+        "A) Analog-to-Digital Converter",
+        "B) Automatic Data Control",
+        "C) Analog Network Device",
+        "D) Audio Digital Circuit"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 14,
+      "kind": "FACT OR FAKE",
+      "prompt": "A full-wave rectifier uses both half-cycles of AC.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 15,
+      "kind": "RAPID FIRE",
+      "prompt": "Which flip-flop is commonly used as a toggle flip-flop?",
+      "options": [
+        "A) SR flip-flop",
+        "B) D flip-flop",
+        "C) T flip-flop",
+        "D) JK flip-flop"
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 16,
+      "kind": "FACT OR FAKE",
+      "prompt": "Silicon is a conductor.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 17,
+      "kind": "RAPID FIRE",
+      "prompt": "Which OpenAI co-founder launched Safe Superintelligence (SSI) in 2024 ?",
+      "options": [
+        "A) ILYA",
+        "B) SAM ALTHMAN",
+        "C) ELON MUSK",
+        "D) MARK ZUKERBURG"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 18,
+      "kind": "FACT OR FAKE",
+      "prompt": "Who co-founded Pixxel, the Bengaluru-based startup building hyperspectral Earth-imaging satellites?",
+      "options": [
+        "A) AWAIS AHMED",
+        "B) ANIRUD SHARMA",
+        "C)K.SIVAN",
+        "D)PAWAN"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 19,
+      "kind": "RAPID FIRE",
+      "prompt": "Which instrument measures frequency?",
+      "options": [
+        "A) Ammeter",
+        "B) Frequency meter",
+        "C) Voltmeter",
+        "D) Wattmeter"
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 20,
+      "kind": "FACT OR FAKE",
+      "prompt": "A transistor has three terminals.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 21,
+      "kind": "RAPID FIRE",
+      "prompt": "What is the full form of PWM?",
+      "options": [
+        "A) Pulse Width Modulation",
+        "B) Power Wave Measurement",
+        "C) Pulse Wave Mixing",
+        "D) Phase Width Modulation"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 22,
+      "kind": "FACT OR FAKE",
+      "prompt": "In a series circuit, current is the same through all components.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 23,
+      "kind": "RAPID FIRE",
+      "prompt": "Which modulation changes the frequency of the carrier signal?",
+      "options": [
+        "A) AM",
+        "B) FM",
+        "C) PM",
+        "D) PCM"
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 24,
+      "kind": "FACT OR FAKE",
+      "prompt": "A photodiode converts electrical energy into light.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 25,
+      "kind": "RAPID FIRE",
+      "prompt": "What is the Boolean expression of a NAND gate?",
+      "options": [
+        "A) A + B",
+        "B) AB",
+        "C) NOT (A AND B)",
+        "D) A XOR B"
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 26,
+      "kind": "FACT OR FAKE",
+      "prompt": "The 555 timer IC can operate in monostable mode.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 27,
+      "kind": "RAPID FIRE",
+      "prompt": "Which communication system uses satellites?",
+      "options": [
+        "A) Optical communication",
+        "B) Satellite communication",
+        "C) Wired communication",
+        "D) NFC"
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 28,
+      "kind": "FACT OR FAKE",
+      "prompt": "Which DeepMind co-founder won the 2024 Nobel Prize in Chemistry for protein structure prediction?",
+      "options": [
+        "A) DEMIS HASSABIS",
+        "B) HINTON",
+        "C) SHANE",
+        "D) JIM KELLER"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 29,
+      "kind": "RAPID FIRE",
+      "prompt": "What is the full form of EEPROM?",
+      "options": [
+        "A) Electronically Erasable Programmable Read-Only Memory",
+        "B) Extended Electrical Program Read Memory",
+        "C) Electronic Energy Processing Random Memory",
+        "D) External Erasable Program Register Memory"
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 30,
+      "kind": "FACT OR FAKE",
+      "prompt": "In a parallel circuit, voltage is the same across all branches.",
+      "options": [
+        "A) Fact",
+        "B) Fake"
+      ],
+      "answer": "A"
+    }
+  ]
+}

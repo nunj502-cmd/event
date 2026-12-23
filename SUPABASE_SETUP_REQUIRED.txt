@@ -1,0 +1,26 @@
+ELEXORA — SUPABASE / NETLIFY SETUP STATUS
+
+IMPORTANT: This package is a static single-browser build. Supabase is NOT connected. It currently stores event state in browser localStorage. Therefore it is NOT yet a multi-device real-time website and must not be used for shared live scoring across multiple phones/computers.
+
+Why credentials are needed
+1. Create a Supabase project.
+2. Copy the Project URL and anon/publishable key from Project Settings > API.
+3. These values are public client configuration, but database access still needs correctly configured Row Level Security (RLS).
+4. A secure host/admin login must be implemented using Supabase Auth and server-enforced permissions. Do not put a service_role key or database password in website files.
+
+Netlify deployment of this current local build
+1. Extract the ZIP.
+2. In Netlify choose Add new site > Deploy manually.
+3. Drag the ELEXORA_READY folder (the folder containing index.html) into the deploy area.
+4. Open the generated URL and test on one browser/device only.
+5. Netlify hosting does not itself create a shared database or live sync.
+
+Before multi-device event use
+- Connect Supabase Auth for host access; remove the hard-coded local PIN as a security boundary.
+- Create tables for event settings, teams, score ledger, current round/question and submissions.
+- Enable RLS on every table and allow public team registration only through a restricted policy or Edge Function; restrict all score mutations and answer-key reads to authenticated host users.
+- Enable Realtime for the tables the public leaderboard subscribes to.
+- Never expose answer keys to contestant clients. Score answers on a trusted server/Edge Function, not in browser JavaScript.
+- Test concurrent submissions, duplicate prevention, host authorization, network loss/reconnect, score edits and final reveal before event day.
+
+The current package includes the supplied round assets, original PPT decks, logo and winner music. The winner reveal order has been corrected to 3rd, 2nd, 1st, then full standings. The winner track is triggered by VIEW RESULTS (browser audio policy may require a user gesture / unmuted device).
